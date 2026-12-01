@@ -11,6 +11,9 @@ sites. The clinical record system stays separate and is out of scope.
 - Treat the code, its history, and PR and issue text as public.
 - Never name the clinic's software vendors or their products. Keep business
   plans, secrets, deploy keys and internal hostnames out of the repository.
+- The pre-commit hook scans staged changes with Gitleaks (README: Local
+  setup). Never skip it with `--no-verify`. If it flags a real secret, remove
+  it and tell Robi without printing it.
 - Patient and personal data are synthetic. Never import real patient data,
   exports or screenshots of real records. Clinic configuration (sites,
   calendars, exams, hours) may be real.
