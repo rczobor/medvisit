@@ -1,0 +1,10 @@
+[extend]
+useDefault = true
+
+# The default rules don't know Convex keys. Cloud keys look like
+# `prod:name|eyJ…`; self-hosted admin keys look like `name|01<hex>`.
+[[rules]]
+id = "convex-key"
+description = "Convex deploy key, project token or self-hosted admin key"
+regex = '''\|(eyJ[A-Za-z0-9+/_-]{20,}={0,2}|01[0-9a-f]{56,})'''
+keywords = ["|eyj", "|01"]

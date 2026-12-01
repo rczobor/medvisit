@@ -16,9 +16,11 @@ This is an early demo. It runs on synthetic data only.
 
 ## Local setup
 
-Needs Node 26.13+, pnpm 12.16.1 and Docker.
+Needs Node 26.13+, pnpm 12.16.1, Docker and
+[Gitleaks](https://github.com/gitleaks/gitleaks) 8.30+.
 
 ```bash
+git config core.hooksPath .githooks # once per clone: scan commits for secrets
 pnpm worktree:setup                 # install from the lockfile
 pnpm convex:up                      # local Convex on 127.0.0.1:3410/3411
 cp .env.example .env.local          # then paste the key from:
