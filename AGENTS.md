@@ -76,8 +76,9 @@ needs `"use node"`.
 
 - Interface copy is Hungarian, written for reception staff: plain verbs,
   sentence case, and errors that say what to do next.
-- Add components with `pnpm dlx shadcn@4.23.0 add <name>`. `components.json`
-  uses the Base UI style. Don't copy UI from other projects.
+- Add components with `pnpm exec shadcn add <name>`, which runs the `shadcn`
+  that `package.json` installs. `components.json` uses the Base UI style. Don't
+  copy UI from other projects.
 - Colors, type and radius come from the tokens in `src/styles.css`. The laser
   red (`--laser`) is reserved for the current-time line. Status is never shown
   by color alone: pair it with an icon, a pattern or text.

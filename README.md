@@ -16,8 +16,9 @@ This is an early demo. It runs on synthetic data only.
 
 ## Local setup
 
-Needs Node 26.13+, pnpm 12.16.1, Docker and
-[Gitleaks](https://github.com/gitleaks/gitleaks) 8.30+.
+Needs the Node and pnpm versions `package.json` pins (`engines.node` and
+`packageManager`), Docker and [Gitleaks](https://github.com/gitleaks/gitleaks)
+8.30+.
 
 ```bash
 git config core.hooksPath .githooks # once per clone: scan commits for secrets
