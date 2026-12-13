@@ -2,7 +2,7 @@
   "name": "medvisit",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": "^26.15.0"
   },
@@ -33,7 +33,7 @@
     "@tanstack/react-start": "1.170.1",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
-    "convex": "^1.51.1",
+    "convex": "^1.51.2",
     "date-fns": "^4.4.0",
     "lucide-react": "^1.89.0",
     "next-themes": "^0.4.6",
