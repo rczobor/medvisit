@@ -4,7 +4,7 @@ name: medvisit
 
 services:
   convex-backend:
-    image: ${CONVEX_BACKEND_IMAGE:-ghcr.io/convex/convex-backend@sha256:3f80ac31cae019a7bf7cd638bf4c2b046e3f0f1038fe673c1e7679c1a43577f7}
+    image: ${CONVEX_BACKEND_IMAGE:-ghcr.io/convex/convex-backend@sha256:3556a7d15dfd037b0c82c2dba3f4d7103eb800a1d11de4112a5460f336f8a06b}
     restart: unless-stopped
     stop_grace_period: 10s
     stop_signal: SIGINT
